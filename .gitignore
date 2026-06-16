@@ -1,0 +1,6 @@
+data/export.xml
+data/export.zip
+data/apple_health_export.zip
+dashboard/data/health.json
+__pycache__/
+*.pyc
